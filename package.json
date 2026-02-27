@@ -1,0 +1,25 @@
+{
+  "name": "arbitrage-detector",
+  "version": "1.0.0",
+  "description": "Solana MEV arbitrage opportunity detector using Helius Gatekeeper WSS + onLogs",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["solana", "mev", "arbitrage", "raydium", "jupiter"],
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0",
+    "@raydium-io/raydium-sdk-v2": "0.2.32-alpha",
+    "bs58": "^5.0.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.12.0"
+  }
+}
